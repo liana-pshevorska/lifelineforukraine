@@ -608,20 +608,21 @@ code {
 }
 .site-footer__base p { font-size: .8125rem; margin: 0; color: rgba(255, 255, 255, .6); }
 
-/* Small "what is it?" explainers at the top of /shipments/ */
+/* Small "what is it?" explainers at the top of /shipments/: three in one row */
 .explainers {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
   margin-bottom: var(--s5);
 }
-.explainer { margin: 0; display: flex; gap: 1rem; align-items: flex-start; }
+.explainer { margin: 0; display: flex; flex-direction: column; gap: .75rem; }
 .explainer img {
-  width: 120px; height: auto; flex: none;
+  width: 120px; height: 120px; object-fit: cover; flex: none;
   border: 1px solid var(--line); border-radius: var(--radius);
 }
 .explainer figcaption { font-size: .85rem; line-height: 1.5; color: var(--ink-soft); }
 @media (max-width: 640px) {
   .explainers { grid-template-columns: 1fr; }
-  .explainer img { width: 100px; }
+  .explainer { flex-direction: row; align-items: flex-start; }
+  .explainer img { width: 100px; height: 100px; }
 }
 .updates__photo--first { margin-top: var(--s4); }
 .explainer__price { display: block; margin-top: .4rem; color: var(--ink); }
