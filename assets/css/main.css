@@ -624,3 +624,4 @@ code {
   .explainer img { width: 100px; }
 }
 .updates__photo--first { margin-top: var(--s4); }
+.explainer__price { display: block; margin-top: .4rem; color: var(--ink); }

@@ -1,0 +1,6 @@
+# Current price of one IFAK, shown on the Shipments page.
+# Source: https://www.amazon.com/dp/B07NS7XHLM (the kit we buy).
+# A weekly scheduled task checks that page and updates these two lines.
+ifak:
+  price: "77.95"
+  checked: "December 2026"
