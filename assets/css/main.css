@@ -608,6 +608,14 @@ code {
 }
 .site-footer__base p { font-size: .8125rem; margin: 0; color: rgba(255, 255, 255, .6); }
 
-/* IFAK explainer at the top of /updates/ */
-.ifak-explainer { padding: 0; margin-bottom: var(--s5); max-width: 420px; }
-.ifak-explainer img { max-width: 260px; margin: 0 auto; display: block; }
+/* IFAK explainer at the top of /updates/: a small picture beside its text */
+.ifak-explainer {
+  padding: 0; margin-bottom: var(--s5); max-width: 640px;
+  display: flex; gap: 1.25rem; align-items: center;
+}
+.ifak-explainer img { width: 150px; max-width: 40%; flex: none; }
+.ifak-explainer figcaption { margin-top: 0; }
+@media (max-width: 480px) {
+  .ifak-explainer img { width: 110px; }
+}
+.updates__photo--first { margin-top: var(--s4); }
