@@ -106,3 +106,21 @@
     - "18 Israeli bandages"
     - "7 IFAK kits"
     - "12 tourniquets"
+
+- period: "September – October 2026"
+  medical:
+    - "75 Israeli bandages"
+    - "9 IFAK kits"
+
+- period: "November 2026"
+  medical:
+    - "101 Israeli bandages"
+    - "12 IFAK kits"
+  note: "Sent as two packages."
+
+- period: "December 2026 – January 2027"
+  medical:
+    - "110 Israeli bandages"
+    - "24 SICH tourniquets"
+    - "10 IFAK kits"
+  note: "In progress: this package is still being put together and has not shipped yet."
